@@ -1,0 +1,49 @@
+{
+  "reconstruction_status": "independent numerical reconstruction; not original source",
+  "precision_mpmath_decimal_digits": 60,
+  "main_parameters": {
+    "epsilon": "1",
+    "delta": "0.05",
+    "m": 22,
+    "output_points": 23
+  },
+  "beta_continuous": "12.07582597810377168388548883297107429849",
+  "beta_finite_m22": "11.90137258948345878606821823161769880674",
+  "continuous_endpoint_risk": "0.0414041105220966504457204673067",
+  "finite_grid_risk_scan": {
+    "node_max_float64": 0.03869243298413809,
+    "lipschitz_constant": 7.95068629474173,
+    "covering_increment": 3.975343147370865e-06,
+    "grid_plus_cover_upper_float64": 0.03869640832728546,
+    "intervals": 1000000,
+    "warning": "Diagnostic only: float64 is not outward-rounded Arb certification."
+  },
+  "relative_improvement_using_grid_upper": 0.0653969415274877,
+  "first_order_coefficients": {
+    "epsilon_1_delta_0.05": {
+      "beta": "12.075825978103771683885488833",
+      "F": "-0.0673074378544977487433985518957"
+    },
+    "epsilon_1_delta_0.95": {
+      "beta": "1.04427985844720685496410506042",
+      "F": "0.00991646903662886039196824625927"
+    },
+    "epsilon_1_delta_0.83755": {
+      "beta": "1.16069029766745624597647365591",
+      "F": "-0.000000756319153192533526658568441353"
+    },
+    "epsilon_1_delta_0.83760": {
+      "beta": "1.16063244962871822240354596273",
+      "F": "0.00000393312890037447265308596065946"
+    }
+  },
+  "historical_report_targets": {
+    "beta_continuous_interval": "(12.0758, 12.0759)",
+    "beta_m22_interval": "(11.90137, 11.90138)",
+    "finite_risk_upper": "< 0.038696414717",
+    "continuous_risk_lower": "> 0.041403856792",
+    "zero_delta_interval": "(0.83755, 0.83760)",
+    "note": "Targets copied from recovered report; this script does not certify them."
+  },
+  "certification_warning": "No Arb interval certificate is produced by this script."
+}
